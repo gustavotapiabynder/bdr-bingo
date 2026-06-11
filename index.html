@@ -5,7 +5,7 @@
 <title>BDR Bingo – June</title>
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
-
+ 
   body {
     background: #000B1F;
     font-family: Arial, 'Helvetica Neue', Helvetica, sans-serif;
@@ -17,7 +17,7 @@
     padding: 32px 16px 48px;
     color: #fff;
   }
-
+ 
   /* HEADER */
   .header {
     width: 100%;
@@ -29,7 +29,7 @@
     gap: 16px;
     flex-wrap: wrap;
   }
-
+ 
   h1 {
     font-size: 36px;
     font-weight: 900;
@@ -37,7 +37,7 @@
     line-height: 1;
   }
   h1 .accent { color: #FCD43F; }
-
+ 
   .subtitle {
     font-size: 12px;
     color: rgba(255,255,255,0.38);
@@ -45,7 +45,7 @@
     line-height: 1.5;
     max-width: 340px;
   }
-
+ 
   .prize-pill {
     background: #FCD43F;
     color: #000B1F;
@@ -57,7 +57,7 @@
     align-self: flex-start;
     margin-top: 4px;
   }
-
+ 
   /* INSTRUCTIONS BANNER */
   .instructions {
     width: 100%;
@@ -71,24 +71,24 @@
     align-items: flex-start;
     gap: 12px;
   }
-
+ 
   .instr-icon {
     font-size: 18px;
     flex-shrink: 0;
     margin-top: 1px;
   }
-
+ 
   .instr-text {
     font-size: 12px;
     color: rgba(255,255,255,0.55);
     line-height: 1.7;
   }
-
+ 
   .instr-text strong {
     color: #FCD43F;
     font-weight: 800;
   }
-
+ 
   /* GRID */
   .grid {
     display: grid;
@@ -97,7 +97,7 @@
     width: 100%;
     max-width: 900px;
   }
-
+ 
   .cell {
     aspect-ratio: 1.55;
     border-radius: 9px;
@@ -115,16 +115,16 @@
     user-select: none;
     -webkit-tap-highlight-color: transparent;
   }
-
+ 
   .cell:hover { transform: scale(1.03); }
   .cell:active { transform: scale(0.97); }
-
+ 
   /* Base colours */
   .c-y { background: #FCD43F; color: #000B1F; }
   .c-p { background: #B080EE; color: #fff; }
   .c-t { background: #0D6664; color: #fff; }
   .c-l { background: #1a2f5e; color: #B5D4F4; }
-
+ 
   /* FREE */
   .c-free {
     background: #fff;
@@ -136,7 +136,7 @@
     cursor: default;
   }
   .c-free:hover { transform: none; }
-
+ 
   /* CHECKED state — dark overlay with tick */
   .cell.checked::after {
     content: '✓';
@@ -151,7 +151,7 @@
     font-weight: 900;
     color: #FCD43F;
   }
-
+ 
   /* Badge */
   .badge {
     position: absolute;
@@ -171,7 +171,7 @@
   .c-p .badge { background: #FCD43F; color: #000B1F; }
   .c-t .badge { background: #FCD43F; color: #000B1F; }
   .c-l .badge { background: #126CFE; color: #fff; }
-
+ 
   /* FOOTER */
   .footer {
     display: flex;
@@ -181,7 +181,7 @@
     margin-top: 14px;
     flex-wrap: wrap;
   }
-
+ 
   .win-label {
     font-size: 10px;
     font-weight: 700;
@@ -189,7 +189,7 @@
     letter-spacing: 0.1em;
     text-transform: uppercase;
   }
-
+ 
   .win-badge {
     background: rgba(255,255,255,0.07);
     border: 1px solid rgba(255,255,255,0.12);
@@ -200,7 +200,7 @@
     padding: 3px 10px;
     letter-spacing: 0.04em;
   }
-
+ 
   /* NAME PROMPT */
   .name-screen {
     width: 100%;
@@ -208,20 +208,20 @@
     text-align: center;
     padding: 40px 0;
   }
-
+ 
   .name-screen h2 {
     font-size: 26px;
     font-weight: 900;
     margin-bottom: 8px;
   }
-
+ 
   .name-screen p {
     font-size: 13px;
     color: rgba(255,255,255,0.45);
     margin-bottom: 24px;
     line-height: 1.6;
   }
-
+ 
   .name-input {
     width: 100%;
     padding: 12px 16px;
@@ -236,10 +236,10 @@
     font-family: inherit;
     text-align: center;
   }
-
+ 
   .name-input:focus { border-color: #FCD43F; }
   .name-input::placeholder { color: rgba(255,255,255,0.25); font-weight: 400; }
-
+ 
   .start-btn {
     width: 100%;
     padding: 12px;
@@ -255,7 +255,7 @@
     transition: opacity 0.15s;
   }
   .start-btn:hover { opacity: 0.88; }
-
+ 
   /* BINGO banner */
   .bingo-banner {
     width: 100%;
@@ -270,7 +270,7 @@
     margin-bottom: 14px;
     letter-spacing: 0.02em;
   }
-
+ 
   .player-tag {
     font-size: 11px;
     font-weight: 700;
@@ -284,7 +284,7 @@
     align-items: center;
     justify-content: space-between;
   }
-
+ 
   .player-name {
     color: #fff;
     font-size: 13px;
@@ -292,7 +292,7 @@
     letter-spacing: 0;
     text-transform: none;
   }
-
+ 
   .switch-btn {
     background: none;
     border: 1px solid rgba(255,255,255,0.15);
@@ -307,12 +307,12 @@
     transition: border-color 0.15s, color 0.15s;
   }
   .switch-btn:hover { border-color: rgba(255,255,255,0.35); color: rgba(255,255,255,0.7); }
-
+ 
   .hidden { display: none !important; }
 </style>
 </head>
 <body>
-
+ 
 <!-- NAME ENTRY SCREEN -->
 <div class="name-screen" id="name-screen">
   <h1 style="margin-bottom:6px;">BDR <span class="accent" style="color:#FCD43F">Bingo</span></h1>
@@ -320,45 +320,45 @@
   <input class="name-input" id="name-input" type="text" placeholder="Your name" maxlength="30" autocomplete="off" />
   <button class="start-btn" id="start-btn">Open My Card →</button>
 </div>
-
+ 
 <!-- BINGO CARD SCREEN -->
 <div id="card-screen" class="hidden" style="width:100%;display:flex;flex-direction:column;align-items:center;">
-
+ 
   <div class="header">
     <div>
       <h1>BDR <span class="accent">Bingo</span> — June</h1>
       <p class="subtitle">Hit the target on each square. First to complete a row, column, or diagonal wins.<br>Tiebreaker: whoever finishes first.</p>
     </div>
-    <div class="prize-pill">🏆 First full line = $100 gift card</div>
+    <div class="prize-pill">🏆 First full line = $25 gift card</div>
   </div>
-
+ 
   <div class="instructions">
     <span class="instr-icon">💡</span>
     <p class="instr-text">
       <strong>How to play:</strong> Click any square once you've hit its target — it locks with a checkmark. Your progress is saved automatically, so you can close and reopen anytime. Complete a full <strong>row</strong>, <strong>column</strong>, or <strong>diagonal</strong> to win. The <strong>FREE</strong> square counts for free toward any line. First to shout bingo wins!
     </p>
   </div>
-
+ 
   <div id="bingo-banner" class="bingo-banner hidden">
     🎉 BINGO! You completed a line — message your manager now!
   </div>
-
+ 
   <div class="player-tag">
     <span>Playing as: <span class="player-name" id="player-name-display"></span></span>
     <button class="switch-btn" id="switch-btn">Switch player</button>
   </div>
-
+ 
   <div class="grid" id="grid"></div>
-
+ 
   <div class="footer">
     <span class="win-label">Win with</span>
     <span class="win-badge">↔ Row</span>
     <span class="win-badge">↕ Column</span>
     <span class="win-badge">⤡ Diagonal</span>
   </div>
-
+ 
 </div>
-
+ 
 <script>
 const SQUARES = [
   { label: "Meeting off Cold Call",        badge: 1 },
@@ -377,9 +377,9 @@ const SQUARES = [
   { label: "Disco from a New Vertical",     badge: 1 },
   { label: "First Disco of the Week",       badge: null },
 ];
-
+ 
 const COLOURS = ['c-y','c-p','c-t','c-l'];
-
+ 
 // Seeded shuffle — same order for everyone
 function seededShuffle(arr, seed) {
   const a = [...arr];
@@ -394,25 +394,25 @@ function seededShuffle(arr, seed) {
   }
   return a;
 }
-
+ 
 const SEED = 20240601;
 const shuffled = seededShuffle(SQUARES, SEED);
 // Insert FREE at position 5 (near centre of 4x4)
 shuffled.splice(5, 0, { label: 'FREE', badge: null, free: true });
 // 16 cells total
-
+ 
 const WIN_LINES = [
   [0,1,2,3],[4,5,6,7],[8,9,10,11],[12,13,14,15], // rows
   [0,4,8,12],[1,5,9,13],[2,6,10,14],[3,7,11,15], // cols
   [0,5,10,15],[3,6,9,12]                          // diagonals
 ];
-
+ 
 let currentPlayer = null;
-
+ 
 function storageKey(name) {
   return 'bdr_bingo_june_' + name.toLowerCase().replace(/\s+/g, '_');
 }
-
+ 
 function loadState(name) {
   try {
     const raw = localStorage.getItem(storageKey(name));
@@ -423,26 +423,26 @@ function loadState(name) {
   state[5] = true;
   return state;
 }
-
+ 
 function saveState(name, state) {
   try {
     localStorage.setItem(storageKey(name), JSON.stringify(state));
   } catch(e) {}
 }
-
+ 
 function checkBingo(state) {
   return WIN_LINES.some(line => line.every(i => state[i]));
 }
-
+ 
 function renderGrid(name) {
   const state = loadState(name);
   const grid = document.getElementById('grid');
   grid.innerHTML = '';
   let ci = 0;
-
+ 
   shuffled.forEach((sq, idx) => {
     const cell = document.createElement('div');
-
+ 
     if (sq.free) {
       cell.className = 'cell c-free';
       cell.innerHTML = 'FREE';
@@ -451,7 +451,7 @@ function renderGrid(name) {
       cell.className = 'cell ' + col;
       const badge = sq.badge !== null ? `<span class="badge">${sq.badge}</span>` : '';
       cell.innerHTML = badge + sq.label;
-
+ 
       cell.addEventListener('click', () => {
         const s = loadState(name);
         s[idx] = !s[idx];
@@ -459,11 +459,11 @@ function renderGrid(name) {
         renderGrid(name);
       });
     }
-
+ 
     if (state[idx]) cell.classList.add('checked');
     grid.appendChild(cell);
   });
-
+ 
   const banner = document.getElementById('bingo-banner');
   if (checkBingo(state)) {
     banner.classList.remove('hidden');
@@ -471,7 +471,7 @@ function renderGrid(name) {
     banner.classList.add('hidden');
   }
 }
-
+ 
 function startCard(name) {
   currentPlayer = name.trim();
   if (!currentPlayer) return;
@@ -480,15 +480,15 @@ function startCard(name) {
   document.getElementById('player-name-display').textContent = currentPlayer;
   renderGrid(currentPlayer);
 }
-
+ 
 document.getElementById('start-btn').addEventListener('click', () => {
   startCard(document.getElementById('name-input').value);
 });
-
+ 
 document.getElementById('name-input').addEventListener('keydown', e => {
   if (e.key === 'Enter') startCard(e.target.value);
 });
-
+ 
 document.getElementById('switch-btn').addEventListener('click', () => {
   document.getElementById('card-screen').classList.add('hidden');
   document.getElementById('name-screen').classList.remove('hidden');
